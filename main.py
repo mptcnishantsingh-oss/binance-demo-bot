@@ -1,0 +1,5 @@
+print("Binance Demo Bot starting...")
+print("Mode: DEMO ONLY")
+print("Strategy: EMA 5 / EMA 50")
+print("Timeframe: 1 minute")
+print("Symbols: XAUUSDT, BTCUSDT")
